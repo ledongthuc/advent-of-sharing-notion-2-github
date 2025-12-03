@@ -1,0 +1,21 @@
+{
+  "name": "advent-of-sharing-notion-2-github",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "scrape-2024": "ts-node scraper.2024.ts"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1"
+  },
+  "dependencies": {
+    "openai": "^6.9.1",
+    "turndown": "^7.2.2"
+  }
+}
